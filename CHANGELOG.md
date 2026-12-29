@@ -6,6 +6,21 @@ History of Clara releases. Download the latest version from
 تاریخچهٔ نسخه‌های منتشرشدهٔ کلارا. دانلود آخرین نسخه از بخش
 [Releases](../../releases/latest) امکان‌پذیر است.
 
+## v1.1.1 — 2026-12-29 (offline + connection fallback / آفلاین و مسیر جایگزین)
+
+- Android app v1.1.1: automatic fallback between clara.iphr.qzz.io and
+  personal.behnoudet.workers.dev when one route is filtered/unreachable
+  (last working route is remembered), short timeouts, clear error message
+- Offline entry with the saved session; cached dashboard, planner,
+  flashcards and chat history; offline banner; planner/flashcard changes
+  made offline are queued and sync on reconnect; network errors never
+  log the user out
+- Website/PWA favicon and home-screen icons use the Clara artwork
+  (/favicon.ico, /icon-192.png, /icon-512.png)
+- Windows exe unchanged from v1.1.0 (web shell; no rebuild needed)
+- اپ اندروید: فالبک خودکار بین دو مسیر سرور، ورود آفلاین با نشست ذخیره‌شده،
+  کش برنامه و فلش‌کارت و گفتگو و صف تغییرات آفلاین؛ فاوآیکون سایت با عکس کلارا
+
 ## v1.1.0 — 2026-12-29 (English support / پشتیبانی از انگلیسی)
 
 **English**
