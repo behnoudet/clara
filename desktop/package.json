@@ -1,0 +1,58 @@
+{
+  "author": "Behnood (behnoudet)",
+  "build": {
+    "appId": "io.qzz.iphr.clara.desktop",
+    "directories": {
+      "buildResources": "build",
+      "output": "dist"
+    },
+    "files": [
+      "main.js",
+      "package.json"
+    ],
+    "nsis": {
+      "allowToChangeInstallationDirectory": true,
+      "artifactName": "Clara-Setup-${version}.exe",
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "oneClick": false,
+      "shortcutName": "Clara"
+    },
+    "portable": {
+      "artifactName": "Clara-Portable-${version}.exe"
+    },
+    "productName": "Clara",
+    "win": {
+      "icon": "build/icon.png",
+      "target": [
+        {
+          "arch": [
+            "x64"
+          ],
+          "target": "nsis"
+        },
+        {
+          "arch": [
+            "x64"
+          ],
+          "target": "portable"
+        }
+      ]
+    }
+  },
+  "description": "Clara — Persian AI study mentor (Windows desktop shell)",
+  "devDependencies": {
+    "electron": "^33.0.0",
+    "electron-builder": "^25.0.0"
+  },
+  "license": "UNLICENSED",
+  "main": "main.js",
+  "name": "clara-desktop",
+  "private": true,
+  "scripts": {
+    "dist": "electron-builder --win",
+    "pack": "electron-builder --win --dir",
+    "start": "electron ."
+  },
+  "version": "1.0.3"
+}

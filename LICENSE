@@ -1,0 +1,26 @@
+Clara — Proprietary License
+
+Copyright (c) 2026 Behnood. All rights reserved.
+
+Clara (the "Software"), including the Telegram bot @ClaraStudyBot, the web
+application at clara.iphr.qzz.io, the Android application, the Windows desktop
+application, and all related artwork, branding, and documentation, is
+proprietary software owned by Behnood.
+
+This repository is a public showcase. It contains documentation, screenshots,
+and the Windows desktop shell only. The core source code of Clara (backend,
+bot, and mobile application) is private and is not licensed under this or any
+open-source license.
+
+No part of the Software may be copied, modified, redistributed, sublicensed,
+sold, reverse engineered, or used to create derivative works, in whole or in
+part, without the prior written permission of the copyright holder.
+
+End users may use the officially published builds (Releases), the official
+website, and the official Telegram bot for their personal study purposes.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE, AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY ARISING
+FROM, OUT OF, OR IN CONNECTION WITH THE SOFTWARE OR ITS USE.

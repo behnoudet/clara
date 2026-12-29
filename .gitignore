@@ -1,0 +1,19 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+desktop/dist/
+out/
+
+# Logs & misc
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
+
+# Local env / secrets — never commit
+.env
+.env.*
+*.keystore
+*.jks
