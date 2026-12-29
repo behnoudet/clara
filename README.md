@@ -75,8 +75,8 @@ New in **v1.1.0**: complete English support alongside Persian.
 
 | Platform | File | Size | Notes |
 |---|---|---|---|
-| 🪟 Windows | [Clara-Setup-1.1.0.exe](https://github.com/behnoudet/clara/releases/download/v1.1.0/Clara-Setup-1.1.0.exe) | ~82 MB | Official installer (NSIS) |
-| 🪟 Windows | [Clara-Portable-1.1.0.exe](https://github.com/behnoudet/clara/releases/download/v1.1.0/Clara-Portable-1.1.0.exe) | ~82 MB | Portable build, no installation |
+| 🪟 Windows | [Clara-Setup-1.1.0.exe](https://github.com/behnoudet/clara/releases/download/v1.1.0/Clara-Setup-1.1.0.exe) | 81.9 MB | Official installer (NSIS) |
+| 🪟 Windows | [Clara-Portable-1.1.0.exe](https://github.com/behnoudet/clara/releases/download/v1.1.0/Clara-Portable-1.1.0.exe) | 81.6 MB | Portable build, no installation |
 | 🤖 Android | [clara-rn-arm64.apk](https://github.com/behnoudet/clara/releases/download/v1.1.0/clara-rn-arm64.apk) | 32.2 MB | React Native; Android 7+, 64-bit phones |
 | 🌐 Web / PWA | [clara.iphr.qzz.io/app](https://clara.iphr.qzz.io/app) | — | No install; add to home screen |
 | ✈️ Telegram | [@ClaraStudyBot](https://t.me/ClaraStudyBot) | — | Official Clara bot |
@@ -205,8 +205,8 @@ Details: [LICENSE](LICENSE)
 
 | بستر | فایل | حجم | توضیح |
 |---|---|---|---|
-| 🪟 ویندوز | [Clara-Setup-1.1.0.exe](https://github.com/behnoudet/clara/releases/download/v1.1.0/Clara-Setup-1.1.0.exe) | حدود ۸۲ مگابایت | نصب‌کنندهٔ رسمی (NSIS) |
-| 🪟 ویندوز | [Clara-Portable-1.1.0.exe](https://github.com/behnoudet/clara/releases/download/v1.1.0/Clara-Portable-1.1.0.exe) | حدود ۸۲ مگابایت | نسخهٔ پرتابل، بدون نیاز به نصب |
+| 🪟 ویندوز | [Clara-Setup-1.1.0.exe](https://github.com/behnoudet/clara/releases/download/v1.1.0/Clara-Setup-1.1.0.exe) | ۸۱٫۹ مگابایت | نصب‌کنندهٔ رسمی (NSIS) |
+| 🪟 ویندوز | [Clara-Portable-1.1.0.exe](https://github.com/behnoudet/clara/releases/download/v1.1.0/Clara-Portable-1.1.0.exe) | ۸۱٫۶ مگابایت | نسخهٔ پرتابل، بدون نیاز به نصب |
 | 🤖 اندروید | [clara-rn-arm64.apk](https://github.com/behnoudet/clara/releases/download/v1.1.0/clara-rn-arm64.apk) | ۳۲٫۲ مگابایت | React Native؛ اندروید ۷+، گوشی‌های ۶۴بیتی |
 | 🌐 وب / PWA | [clara.iphr.qzz.io/app](https://clara.iphr.qzz.io/app) | — | بدون نصب؛ قابل افزودن به صفحهٔ اصلی |
 | ✈️ تلگرام | [@ClaraStudyBot](https://t.me/ClaraStudyBot) | — | ربات رسمی کلارا |
