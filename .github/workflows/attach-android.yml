@@ -12,8 +12,8 @@ permissions:
   contents: write
 
 env:
-  TAG: v1.1.1
-  APK_URL: https://expo.dev/artifacts/eas/2W7jER_KOgebAiriA4RCGAxzWuh-QaU9IvjllgEJS1o.apk
+  TAG: v1.1.2
+  APK_URL: https://expo.dev/artifacts/eas/Qqa49yF4vsxGWRB10CKznEBVbhJUNDwVRx2lbYLe5ac.apk
 
 jobs:
   attach:
