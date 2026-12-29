@@ -4,7 +4,7 @@
 
 <br/>
 
-[![Version](https://img.shields.io/badge/version-1.1.1-12b374?style=for-the-badge)](CHANGELOG.md)
+[![Version](https://img.shields.io/badge/version-1.1.2-12b374?style=for-the-badge)](CHANGELOG.md)
 [![Platform](https://img.shields.io/badge/platform-Windows%20%7C%20Android%20%7C%20Web%20%7C%20Telegram-0a7a4c?style=for-the-badge)](#-download)
 [![Language](https://img.shields.io/badge/language-English%20%7C%20%D9%81%D8%A7%D8%B1%D8%B3%DB%8C%20(RTL)-12b374?style=for-the-badge)](#-english--persian)
 [![License](https://img.shields.io/badge/license-Proprietary-lightgrey?style=for-the-badge)](LICENSE)
@@ -13,7 +13,7 @@
 
 [![Windows](https://img.shields.io/badge/🪟_Windows-Setup.exe-0078D4?style=for-the-badge)](https://github.com/behnoudet/clara/releases/download/v1.1.0/Clara-Setup-1.1.0.exe)
 [![Windows Portable](https://img.shields.io/badge/🪟_Windows-Portable.exe-00A4EF?style=for-the-badge)](https://github.com/behnoudet/clara/releases/download/v1.1.0/Clara-Portable-1.1.0.exe)
-[![Android](https://img.shields.io/badge/🤖_Android-APK-3DDC84?style=for-the-badge)](https://github.com/behnoudet/clara/releases/download/v1.1.1/clara-rn-arm64.apk)
+[![Android](https://img.shields.io/badge/🤖_Android-APK-3DDC84?style=for-the-badge)](https://github.com/behnoudet/clara/releases/download/v1.1.2/clara-rn-arm64.apk)
 [![Web](https://img.shields.io/badge/🌐_Web-PWA-12b374?style=for-the-badge)](https://clara.iphr.qzz.io/app)
 [![Telegram](https://img.shields.io/badge/✈️_Telegram-@ClaraStudyBot-26A5E4?style=for-the-badge)](https://t.me/ClaraStudyBot)
 
@@ -38,7 +38,7 @@ one-time code, then use that code on the web, Android or Windows.
 
 ## 🌍 English & Persian
 
-New in **v1.1.1**: offline entry with saved session, cached planner/flashcards/chat, queued offline changes, and automatic fallback between the main domain and the workers.dev route when a network filters one of them. (v1.1.0 added complete English support alongside Persian.)
+New in **v1.1.2**: a native **Study panel** in the Android app — study totals, a 7-day trend chart, per-subject breakdown, daily-goal progress and quick session logging — plus bug fixes and stability improvements.
 
 - **Everywhere:** the landing page, the web/PWA app, the Android app, the
   Windows app (via the web app) and the Telegram bot menus/help all speak
@@ -59,7 +59,7 @@ New in **v1.1.1**: offline entry with saved session, cached planner/flashcards/c
 |---|---|---|
 | 🧪 **Smart quizzes**<br/>Multiple-choice quizzes on any topic, with selectable question count, results and answer review; PDF booklet with Vazirmatn and LaTeX math | 📅 **Planner**<br/>Daily and weekly planning, plus an AI-generated weekly plan built around your goal and available time | 🃏 **SM-2 flashcards**<br/>Spaced-repetition review with the SM-2 algorithm |
 | 📄 **PDF tools**<br/>Summarize notes and books, generate an audio podcast, or build a quiz from a PDF | 💬 **Mentor chat**<br/>Formal, well-formatted conversation in English or Persian with key points highlighted | 👥 **Six roles**<br/>Konkur student, school student, university student, language learner, self-learner, teacher/counselor — with role-adapted menus and quiz styles |
-| ⏰ **Reminders & classes**<br/>Study reminders and weekly class schedules in the Telegram bot | 🔑 **Bring your own key (BYOK)**<br/>Free daily quota, or connect your own Gemini key for uncapped use | 🎨 **Bilingual experience**<br/>Full RTL Persian / LTR English, Vazirmatn, light/dark themes and a page-flipping book loading animation |
+| 📊 **Study panel**<br/>Study totals, 7-day trend chart, per-subject breakdown, daily-goal progress and quick session logging in the Android app | ⏰ **Reminders & classes**<br/>Study reminders and weekly class schedules in the Telegram bot | 🔑 **Bring your own key (BYOK)**<br/>Free daily quota, or connect your own Gemini key for uncapped use | 🎨 **Bilingual experience**<br/>Full RTL Persian / LTR English, Vazirmatn, light/dark themes and a page-flipping book loading animation |
 
 ## 📱 Screenshots
 
@@ -77,7 +77,7 @@ New in **v1.1.1**: offline entry with saved session, cached planner/flashcards/c
 |---|---|---|---|
 | 🪟 Windows | [Clara-Setup-1.1.0.exe](https://github.com/behnoudet/clara/releases/download/v1.1.0/Clara-Setup-1.1.0.exe) | 81.9 MB | Official installer (NSIS) |
 | 🪟 Windows | [Clara-Portable-1.1.0.exe](https://github.com/behnoudet/clara/releases/download/v1.1.0/Clara-Portable-1.1.0.exe) | 81.6 MB | Portable build, no installation |
-| 🤖 Android | [clara-rn-arm64.apk](https://github.com/behnoudet/clara/releases/download/v1.1.1/clara-rn-arm64.apk) | 32.3 MB | React Native v1.1.1, offline-capable; Android 7+, 64-bit phones |
+| 🤖 Android | [clara-rn-arm64.apk](https://github.com/behnoudet/clara/releases/download/v1.1.2/clara-rn-arm64.apk) | 32.3 MB | React Native v1.1.2 with study panel; Android 7+, 64-bit phones |
 | 🌐 Web / PWA | [clara.iphr.qzz.io/app](https://clara.iphr.qzz.io/app) | — | No install; add to home screen |
 | ✈️ Telegram | [@ClaraStudyBot](https://t.me/ClaraStudyBot) | — | Official Clara bot |
 
@@ -176,7 +176,7 @@ Details: [LICENSE](LICENSE)
 
 ### 🌍 انگلیسی و فارسی
 
-تازه در **نسخهٔ ۱٫۱٫۱**: ورود آفلاین با نشست ذخیره‌شده، کش برنامه و فلش‌کارت و گفتگو، صف تغییرات آفلاین و جابه‌جایی خودکار بین دامنه اصلی و مسیر جایگزین وقتی یکی فیلتر است. (نسخهٔ ۱٫۱٫۰ پشتیبانی کامل انگلیسی را اضافه کرد.)
+تازه در **نسخهٔ ۱٫۱٫۲**: **پنل مطالعه** در اپ اندروید — آمار مطالعه، نمودار روند هفتگی، تفکیک بر اساس درس، پیشرفت هدف روزانه و ثبت سریع جلسهٔ مطالعه — به‌همراه رفع چند باگ و بهبود پایداری.
 
 - **در همه‌جا:** صفحهٔ معرفی، وب‌اپ/PWA، اپ اندروید، نسخهٔ ویندوز (از طریق
   وب‌اپ) و منوها و راهنمای ربات تلگرام، انگلیسی یا فارسی صحبت می‌کنند.
@@ -207,7 +207,7 @@ Details: [LICENSE](LICENSE)
 |---|---|---|---|
 | 🪟 ویندوز | [Clara-Setup-1.1.0.exe](https://github.com/behnoudet/clara/releases/download/v1.1.0/Clara-Setup-1.1.0.exe) | ۸۱٫۹ مگابایت | نصب‌کنندهٔ رسمی (NSIS) |
 | 🪟 ویندوز | [Clara-Portable-1.1.0.exe](https://github.com/behnoudet/clara/releases/download/v1.1.0/Clara-Portable-1.1.0.exe) | ۸۱٫۶ مگابایت | نسخهٔ پرتابل، بدون نیاز به نصب |
-| 🤖 اندروید | [clara-rn-arm64.apk](https://github.com/behnoudet/clara/releases/download/v1.1.1/clara-rn-arm64.apk) | ۳۲٫۳ مگابایت | React Native؛ اندروید ۷+، گوشی‌های ۶۴بیتی |
+| 🤖 اندروید | [clara-rn-arm64.apk](https://github.com/behnoudet/clara/releases/download/v1.1.2/clara-rn-arm64.apk) | ۳۲٫۳ مگابایت | React Native؛ اندروید ۷+، گوشی‌های ۶۴بیتی |
 | 🌐 وب / PWA | [clara.iphr.qzz.io/app](https://clara.iphr.qzz.io/app) | — | بدون نصب؛ قابل افزودن به صفحهٔ اصلی |
 | ✈️ تلگرام | [@ClaraStudyBot](https://t.me/ClaraStudyBot) | — | ربات رسمی کلارا |
 

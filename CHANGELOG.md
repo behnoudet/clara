@@ -6,6 +6,18 @@ History of Clara releases. Download the latest version from
 تاریخچهٔ نسخه‌های منتشرشدهٔ کلارا. دانلود آخرین نسخه از بخش
 [Releases](../../releases/latest) امکان‌پذیر است.
 
+## v1.1.2 — 2026-12-29 (study panel / پنل مطالعه)
+
+- **New: Study panel in the Android app** — study totals for today, the
+  last 7 and 30 days, a 7-day trend chart, per-subject breakdown,
+  daily-goal progress, quick session logging (subject, minutes and
+  optional test counts) and recent-session history
+- Bug fixes and stability improvements
+- **جدید: پنل مطالعه در اپ اندروید** — آمار مطالعهٔ امروز و ۷ و ۳۰ روز
+  اخیر، نمودار روند هفتگی، تفکیک بر اساس درس، پیشرفت هدف روزانه و ثبت
+  سریع جلسهٔ مطالعه
+- رفع چند باگ و بهبود پایداری
+
 ## v1.1.1 — 2026-12-29 (offline + connection fallback / آفلاین و مسیر جایگزین)
 
 - Android app v1.1.1: automatic fallback between clara.iphr.qzz.io and
