@@ -1,23 +1,21 @@
 <div align="center">
 
-<img src="assets/icon.png" alt="Clara — کلارا" width="160" />
+<img src="assets/banner.png" alt="Clara — کلارا، مشاور و مربی مطالعهٔ هوشمند فارسی‌زبان" width="100%" />
 
-# Clara — کلارا
+<br/>
 
-### مشاور و مربی مطالعهٔ هوشمند فارسی‌زبان
+[![Version](https://img.shields.io/badge/version-1.0.3-12b374?style=for-the-badge)](CHANGELOG.md)
+[![Platform](https://img.shields.io/badge/platform-Windows%20%7C%20Android%20%7C%20Web%20%7C%20Telegram-0a7a4c?style=for-the-badge)](#-دانلود--download)
+[![Language](https://img.shields.io/badge/language-فارسی%20(RTL)-12b374?style=for-the-badge)](#)
+[![License](https://img.shields.io/badge/license-Proprietary-lightgrey?style=for-the-badge)](LICENSE)
 
-**A Persian AI study mentor — on Telegram, the web, Android, and Windows.**
+### ⬇️ دانلود مستقیم — Download
 
-[![Version](https://img.shields.io/badge/version-1.0.3-2ea44f)](CHANGELOG.md)
-[![Platform](https://img.shields.io/badge/platform-Windows%20%7C%20Android%20%7C%20Web%20%7C%20Telegram-blue)](#-دانلود--download)
-[![License](https://img.shields.io/badge/license-Proprietary-lightgrey)](LICENSE)
-[![Language](https://img.shields.io/badge/language-فارسی%20(RTL)-brightgreen)](#)
-
-[🤖 ربات تلگرام](https://t.me/ClaraStudyBot) ·
-[🌐 نسخهٔ وب / PWA](https://clara.iphr.qzz.io/app) ·
-[⬇️ دانلود](../../releases/latest) ·
-[📖 راهنمای کاربر](docs/user-guide.md) ·
-[📝 تغییرات](CHANGELOG.md)
+[![Windows](https://img.shields.io/badge/🪟_Windows-Setup.exe-0078D4?style=for-the-badge)](https://github.com/behnoudet/clara/releases/download/v1.0.3/Clara-Setup-1.0.3.exe)
+[![Windows Portable](https://img.shields.io/badge/🪟_Windows-Portable.exe-00A4EF?style=for-the-badge)](https://github.com/behnoudet/clara/releases/download/v1.0.3/Clara-Portable-1.0.3.exe)
+[![Android](https://img.shields.io/badge/🤖_Android-APK-3DDC84?style=for-the-badge)](https://github.com/behnoudet/clara/releases/download/v1.0.3/clara-rn-arm64.apk)
+[![Web](https://img.shields.io/badge/🌐_Web-PWA-12b374?style=for-the-badge)](https://clara.iphr.qzz.io/app)
+[![Telegram](https://img.shields.io/badge/✈️_Telegram-@ClaraStudyBot-26A5E4?style=for-the-badge)](https://t.me/ClaraStudyBot)
 
 </div>
 
@@ -38,22 +36,15 @@
 
 ## ✨ امکانات
 
-- **شش نقش کاربری** — دانش‌آموز کنکوری، دانش‌آموز مدرسه، دانشجو، زبان‌آموز،
-  یادگیرندهٔ آزاد و معلم/مشاور؛ منوها، تب‌ها و سبک آزمون برای هر نقش شخصی‌سازی می‌شود.
-- **آزمون داخل اپ** — آزمون تستی از هر موضوعی، با تعداد سؤال قابل انتخاب، نتیجه و
-  مرور پاسخ‌ها؛ خروجی دفترچهٔ PDF با فونت وزیرمتن و رندر فرمول‌های LaTeX.
-- **برنامه‌ریز روزانه و هفتگی** — برنامهٔ روز و هفته، به‌همراه برنامهٔ هفتگی
-  تولیدشده با هوش مصنوعی بر اساس هدف‌ها و زمان‌های شما.
-- **فلش‌کارت با تکرار فاصله‌دار (SM-2)** — مرور هوشمند کارت‌ها بر پایهٔ الگوریتم SM-2.
-- **ابزارهای PDF** — خلاصه‌سازی جزوه و کتاب، تولید پادکست صوتی و ساخت آزمون از روی فایل PDF.
-- **چت با مربی مطالعه** — گفت‌وگوی فارسی رسمی با قالب‌بندی مرتب و برجسته‌سازی نکته‌های مهم.
-- **یادآوری و کلاس‌ها** — یادآوری مطالعه و مدیریت برنامهٔ کلاس‌ها در ربات تلگرام.
-- **کلید شخصی (BYOK)** — سهمیهٔ رایگان روزانه، یا اتصال کلید شخصی Gemini برای استفادهٔ بدون سقف.
-- **پنل مدیریت** — مدیریت کاربران، سهمیه‌ها و تنظیمات برای مالک سامانه.
-- **تجربهٔ کاربری فارسی** — راست‌چین کامل، فونت وزیرمتن، حالت روشن/تاریک و
-  انیمیشن لودینگ کتابِ ورق‌خورنده.
+| | | |
+|---|---|---|
+| 🧪 **آزمون هوشمند**<br/>آزمون تستی از هر موضوعی، با تعداد سؤال قابل انتخاب، نتیجه و مرور پاسخ‌ها؛ دفترچهٔ PDF با وزیرمتن و فرمول LaTeX | 📅 **برنامه‌ریز**<br/>برنامهٔ روزانه و هفتگی، به‌همراه برنامهٔ هفتگی تولیدشده با هوش مصنوعی بر اساس هدف و زمان شما | 🃏 **فلش‌کارت SM-2**<br/>مرور هوشمند کارت‌ها با الگوریتم تکرار فاصله‌دار SM-2 |
+| 📄 **ابزار PDF**<br/>خلاصه‌سازی جزوه و کتاب، پادکست صوتی و ساخت آزمون از روی فایل PDF | 💬 **چت با مربی**<br/>گفت‌وگوی فارسی رسمی با قالب‌بندی مرتب و برجسته‌سازی نکته‌های مهم | 👥 **شش نقش کاربری**<br/>کنکوری، مدرسه، دانشجو، زبان‌آموز، یادگیری آزاد و معلم/مشاور؛ منو و سبک آزمون شخصی‌سازی‌شده |
+| ⏰ **یادآوری و کلاس**<br/>یادآوری مطالعه و مدیریت برنامهٔ کلاس‌ها در ربات تلگرام | 🔑 **کلید شخصی (BYOK)**<br/>سهمیهٔ رایگان روزانه، یا اتصال کلید شخصی Gemini برای استفادهٔ بدون سقف | 🎨 **تجربهٔ فارسی**<br/>راست‌چین کامل، وزیرمتن، روشن/تاریک و لودینگ کتابِ ورق‌خورنده |
 
 ## 📱 تصاویر
+
+<img src="assets/gallery.png" alt="نگاهی به کلارا — خانه، برنامه‌ریز، آزمون و گفتگو" width="100%" />
 
 | خانه | برنامه‌ریز | آزمون |
 |:---:|:---:|:---:|
@@ -63,62 +54,42 @@
 
 ## ⬇️ دانلود
 
-آخرین نسخه‌ها از بخش [**Releases**](../../releases/latest) قابل دریافت‌اند:
+| بستر | فایل | حجم | توضیح |
+|---|---|---|---|
+| 🪟 ویندوز | [Clara-Setup-1.0.3.exe](https://github.com/behnoudet/clara/releases/download/v1.0.3/Clara-Setup-1.0.3.exe) | ۸۱٫۹ مگابایت | نصب‌کنندهٔ رسمی (NSIS) |
+| 🪟 ویندوز | [Clara-Portable-1.0.3.exe](https://github.com/behnoudet/clara/releases/download/v1.0.3/Clara-Portable-1.0.3.exe) | ۸۱٫۶ مگابایت | نسخهٔ پرتابل، بدون نیاز به نصب |
+| 🤖 اندروید | [clara-rn-arm64.apk](https://github.com/behnoudet/clara/releases/download/v1.0.3/clara-rn-arm64.apk) | ۳۲٫۲ مگابایت | React Native؛ اندروید ۷+، گوشی‌های ۶۴بیتی |
+| 🌐 وب / PWA | [clara.iphr.qzz.io/app](https://clara.iphr.qzz.io/app) | — | بدون نصب؛ قابل افزودن به صفحهٔ اصلی |
+| ✈️ تلگرام | [@ClaraStudyBot](https://t.me/ClaraStudyBot) | — | ربات رسمی کلارا |
 
-| بستر | فایل | توضیح |
-|---|---|---|
-| 🪟 ویندوز | `Clara-Setup-x.y.z.exe` | نصب‌کنندهٔ رسمی (NSIS) |
-| 🪟 ویندوز | `Clara-Portable-x.y.z.exe` | نسخهٔ پرتابل، بدون نیاز به نصب |
-| 🤖 اندروید | `clara-*.apk` | اپلیکیشن React Native (نسخهٔ فعلی: v1.0.3) |
-| 🌐 وب / PWA | [clara.iphr.qzz.io/app](https://clara.iphr.qzz.io/app) | بدون نصب؛ قابل افزودن به صفحهٔ اصلی |
-| ✈️ تلگرام | [@ClaraStudyBot](https://t.me/ClaraStudyBot) | ربات رسمی کلارا |
-
-راهنمای نصب و شروع کار: [docs/user-guide.md](docs/user-guide.md)
+راهنمای نصب و شروع کار: [docs/user-guide.md](docs/user-guide.md) ·
+همهٔ نسخه‌ها: [Releases](../../releases)
 
 ## 🏗️ معماری (نمای کلی)
 
 کلارا روی لبهٔ شبکه (Edge) اجرا می‌شود؛ یک بک‌اند واحد به هر چهار کلاینت سرویس می‌دهد:
 
-</div>
-
-```mermaid
-flowchart TB
-    subgraph Clients["کلاینت‌ها — Clients"]
-        TG["✈️ Telegram Bot<br/>@ClaraStudyBot"]
-        WEB["🌐 Web / PWA<br/>clara.iphr.qzz.io/app"]
-        AND["🤖 Android App<br/>React Native (Expo)"]
-        WIN["🪟 Windows App<br/>Electron shell"]
-    end
-
-    subgraph Edge["Cloudflare Edge"]
-        W["⚙️ Cloudflare Worker<br/>API · Auth · Bot webhook"]
-        DO[("🗄️ Durable Objects<br/>users · groups · state")]
-        W --- DO
-    end
-
-    AI["🧠 Google Gemini<br/>chat · quiz · planner · PDF"]
-
-    TG --> W
-    WEB --> W
-    AND --> W
-    WIN --> WEB
-    W --> AI
-```
-
-<div dir="rtl">
+<img src="assets/architecture.png" alt="معماری کلارا" width="100%" />
 
 - **بک‌اند:** Cloudflare Workers + Durable Objects — بدون سرور سنتی، با تأخیر کم در سراسر جهان.
-- **هوش مصنوعی:** Google Gemini (سهمیهٔ رایگان روزانه یا کلید شخصی کاربر — BYOK).
+- **هوش مصنوعی:** Google Gemini (سهمیهٔ رایگان روزانه یا کلید شخصی کاربر — BYOK) و Workers AI برای تصویر و صدا.
 - **اندروید:** React Native با Expo؛ رابط فارسی راست‌چین، روشن/تاریک.
 - **ویندوز:** پوستهٔ سبک Electron روی وب‌اپلیکیشن رسمی کلارا (کد آن در پوشهٔ [`desktop/`](desktop/) همین مخزن است).
 - **وب:** PWA نصب‌پذیر با ورود ماندگار (کوکی ۹۰ روزه).
 
 ## 🛠️ پشتهٔ فناوری
 
+![Cloudflare](https://img.shields.io/badge/Cloudflare-Workers%20%2B%20Durable%20Objects-F38020?style=flat-square&logo=cloudflare&logoColor=white)
+![Gemini](https://img.shields.io/badge/Google-Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)
+![React Native](https://img.shields.io/badge/React%20Native-Expo-61DAFB?style=flat-square&logo=react&logoColor=black)
+![Electron](https://img.shields.io/badge/Electron-Desktop-47848F?style=flat-square&logo=electron&logoColor=white)
+![Telegram](https://img.shields.io/badge/Telegram-Bot%20API-26A5E4?style=flat-square&logo=telegram&logoColor=white)
+![PWA](https://img.shields.io/badge/PWA-Vazirmatn%20RTL-12b374?style=flat-square)
+
 | لایه | فناوری |
 |---|---|
 | Backend | Cloudflare Workers, Durable Objects |
-| AI | Google Gemini |
+| AI | Google Gemini, Workers AI |
 | Android | Expo / React Native |
 | Desktop | Electron + electron-builder |
 | Web | PWA, Vazirmatn font, RTL |
@@ -131,6 +102,24 @@ flowchart TB
 - [ ] آمار پیشرفت و نمودارهای مطالعه در خانه
 - [ ] پشتیبانی از فایل‌های صوتی و تصویری در چت
 - [ ] نسخهٔ iOS
+
+## ❓ پرسش‌های پرتکرار
+
+**چطور وارد شوم؟** در ربات تلگرام [@ClaraStudyBot](https://t.me/ClaraStudyBot)
+دستور `/login` را بزنید و کد را در وب، اندروید یا ویندوز وارد کنید.
+
+**کلارا رایگان است؟** بله؛ سهمیهٔ رایگان روزانه دارد و برای استفادهٔ بیشتر
+می‌توانید کلید شخصی Gemini خود را متصل کنید (BYOK).
+
+**فقط برای کنکور است؟** خیر؛ شش نقش دارد و آزمون و برنامه‌ریزی برای هر
+موضوعی — زبان، دانشگاه، مهارت حرفه‌ای و یادگیری آزاد — کار می‌کند.
+
+**نسخهٔ ویندوز چطور کار می‌کند؟** یک برنامهٔ دسکتاپ واقعی (Electron) است که
+وب‌اپلیکیشن رسمی کلارا را با پنجره و آیکون خودش اجرا می‌کند؛ به اینترنت نیاز دارد
+و ورود شما در آن ذخیره می‌ماند.
+
+**APK روی گوشی من نصب می‌شود؟** روی تقریباً همهٔ گوشی‌های اندروید ۷ به بالای
+۶۴بیتی (از حدود ۲۰۱۷ به بعد) بله.
 
 ## 👤 نویسنده
 
