@@ -1,7 +1,42 @@
 # Changelog — تغییرات کلارا
 
+History of Clara releases. Download the latest version from
+[Releases](../../releases/latest).
+
 تاریخچهٔ نسخه‌های منتشرشدهٔ کلارا. دانلود آخرین نسخه از بخش
 [Releases](../../releases/latest) امکان‌پذیر است.
+
+## v1.1.0 — 2026-12-29 (English support / پشتیبانی از انگلیسی)
+
+**English**
+
+- Clara is now fully bilingual: complete English support alongside Persian on
+  the landing page, web/PWA, Android app, Windows app and Telegram bot
+  (menus, help, settings, onboarding)
+- One language preference stored on your profile — the bot, the app and
+  Clara's replies stay in the same language; switch with `/language` in the
+  bot or the language card in the app
+- Clara answers, and generates quizzes and AI weekly plans, in your language
+- English mode: LTR layout, Gregorian dates, Latin numerals, A–D quiz options;
+  Persian mode keeps RTL, Jalali dates and Persian digits. Your own content is
+  never auto-translated
+- Android app updated to v1.1.0 (arm64 APK); Windows installer/portable rebuilt
+  as 1.1.0
+
+**فارسی**
+
+- کلارا دوزبانه شد: پشتیبانی کامل از انگلیسی در کنار فارسی در صفحهٔ معرفی،
+  وب‌اپ/PWA، اپ اندروید، نسخهٔ ویندوز و ربات تلگرام (منوها، راهنما، تنظیمات و
+  شروع کار)
+- انتخاب زبان در پروفایل ذخیره می‌شود تا ربات، اپ و پاسخ‌های کلارا هم‌زبان
+  بمانند؛ تعویض با دستور `/language` در ربات یا کارت زبان در اپ
+- کلارا به زبان شما پاسخ می‌دهد و آزمون و برنامهٔ هفتگی هوش مصنوعی را هم به
+  همان زبان می‌سازد
+- حالت انگلیسی: چیدمان چپ‌چین، تاریخ میلادی، ارقام لاتین و گزینه‌های A تا D؛
+  حالت فارسی مثل قبل راست‌چین با تاریخ جلالی و ارقام فارسی. محتوای شخصی شما
+  هرگز خودکار ترجمه نمی‌شود
+- اپ اندروید به نسخهٔ ۱٫۱٫۰ رسید (APK نسخهٔ arm64) و نصب‌کننده و نسخهٔ پرتابل
+  ویندوز هم با نسخهٔ 1.1.0 ساخته شدند
 
 ## v1.0.3 — 2026-12-29 (اپ اندروید)
 

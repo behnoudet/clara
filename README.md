@@ -1,131 +1,239 @@
 <div align="center">
 
-<img src="assets/banner.png" alt="Clara — کلارا، مشاور و مربی مطالعهٔ هوشمند فارسی‌زبان" width="100%" />
+<img src="assets/banner.png" alt="Clara — bilingual (English / Persian) AI study mentor" width="100%" />
 
 <br/>
 
-[![Version](https://img.shields.io/badge/version-1.0.3-12b374?style=for-the-badge)](CHANGELOG.md)
-[![Platform](https://img.shields.io/badge/platform-Windows%20%7C%20Android%20%7C%20Web%20%7C%20Telegram-0a7a4c?style=for-the-badge)](#-دانلود--download)
-[![Language](https://img.shields.io/badge/language-فارسی%20(RTL)-12b374?style=for-the-badge)](#)
+[![Version](https://img.shields.io/badge/version-1.1.0-12b374?style=for-the-badge)](CHANGELOG.md)
+[![Platform](https://img.shields.io/badge/platform-Windows%20%7C%20Android%20%7C%20Web%20%7C%20Telegram-0a7a4c?style=for-the-badge)](#-download)
+[![Language](https://img.shields.io/badge/language-English%20%7C%20%D9%81%D8%A7%D8%B1%D8%B3%DB%8C%20(RTL)-12b374?style=for-the-badge)](#-english--persian)
 [![License](https://img.shields.io/badge/license-Proprietary-lightgrey?style=for-the-badge)](LICENSE)
 
-### ⬇️ دانلود مستقیم — Download
+### ⬇️ Download — دانلود مستقیم
 
-[![Windows](https://img.shields.io/badge/🪟_Windows-Setup.exe-0078D4?style=for-the-badge)](https://github.com/behnoudet/clara/releases/download/v1.0.3/Clara-Setup-1.0.3.exe)
-[![Windows Portable](https://img.shields.io/badge/🪟_Windows-Portable.exe-00A4EF?style=for-the-badge)](https://github.com/behnoudet/clara/releases/download/v1.0.3/Clara-Portable-1.0.3.exe)
-[![Android](https://img.shields.io/badge/🤖_Android-APK-3DDC84?style=for-the-badge)](https://github.com/behnoudet/clara/releases/download/v1.0.3/clara-rn-arm64.apk)
+[![Windows](https://img.shields.io/badge/🪟_Windows-Setup.exe-0078D4?style=for-the-badge)](https://github.com/behnoudet/clara/releases/download/v1.1.0/Clara-Setup-1.1.0.exe)
+[![Windows Portable](https://img.shields.io/badge/🪟_Windows-Portable.exe-00A4EF?style=for-the-badge)](https://github.com/behnoudet/clara/releases/download/v1.1.0/Clara-Portable-1.1.0.exe)
+[![Android](https://img.shields.io/badge/🤖_Android-APK-3DDC84?style=for-the-badge)](https://github.com/behnoudet/clara/releases/download/v1.1.0/clara-rn-arm64.apk)
 [![Web](https://img.shields.io/badge/🌐_Web-PWA-12b374?style=for-the-badge)](https://clara.iphr.qzz.io/app)
 [![Telegram](https://img.shields.io/badge/✈️_Telegram-@ClaraStudyBot-26A5E4?style=for-the-badge)](https://t.me/ClaraStudyBot)
+
+**English & Persian (فارسی)** — pick your language once; Clara, the app and the bot all follow it.
 
 </div>
 
 ---
 
-<div dir="rtl">
+## What is Clara?
 
-## کلارا چیست؟
+**Clara** is a formal, professional AI study mentor and counselor, now fully
+**bilingual in English and Persian (فارسی)**. She is available on four platforms:
+a Telegram bot, a web app (PWA), an Android app and a Windows desktop app.
+Clara is designed for every kind of studying — not only exams — from school and
+university students to language learners and self-learners. In Persian she is
+fully right-to-left with the Vazirmatn typeface; in English she switches to a
+clean left-to-right layout with Gregorian dates and Latin numerals.
 
-**کلارا** یک مشاور و مربی مطالعهٔ هوشمند فارسی‌زبان است که در چهار بستر در دسترس است:
-ربات تلگرام، وب‌اپلیکیشن (PWA)، اپلیکیشن اندروید و برنامهٔ دسکتاپ ویندوز.
-کلارا با لحنی رسمی و حرفه‌ای، کاملاً راست‌چین و با فونت وزیرمتن، برای همهٔ موضوعات
-مطالعه — نه فقط کنکور — طراحی شده است؛ از دانش‌آموز و دانشجو تا زبان‌آموز و
-علاقه‌مند به یادگیری آزاد.
+Sign-in is unified across platforms: send `/login` to the Telegram bot to get a
+one-time code, then use that code on the web, Android or Windows.
 
-ورود به همهٔ بسترها یکپارچه است: کافی است در ربات تلگرام دستور `/login` را بزنید
-تا کد ورود بگیرید و با همان کد وارد وب، اندروید یا ویندوز شوید.
+## 🌍 English & Persian
 
-## ✨ امکانات
+New in **v1.1.0**: complete English support alongside Persian.
+
+- **Everywhere:** the landing page, the web/PWA app, the Android app, the
+  Windows app (via the web app) and the Telegram bot menus/help all speak
+  English or Persian.
+- **One preference:** your language is stored on your profile, so the bot, the
+  app and Clara's replies stay in the same language. Switch any time with
+  `/language` in the bot or the language card in the app's *More* section.
+- **Clara replies in your language** — headings, confirmations and summaries
+  included — and quizzes and AI weekly plans are generated in your language too.
+- **Locale-aware details:** Jalali dates and Persian digits in Persian mode;
+  Gregorian dates, Latin digits, A–D quiz options and LTR layout in English mode.
+- Persian remains the default; English is one tap away. Your own content
+  (notes, plans, flashcards, chat) is never auto-translated.
+
+## ✨ Features
 
 | | | |
 |---|---|---|
-| 🧪 **آزمون هوشمند**<br/>آزمون تستی از هر موضوعی، با تعداد سؤال قابل انتخاب، نتیجه و مرور پاسخ‌ها؛ دفترچهٔ PDF با وزیرمتن و فرمول LaTeX | 📅 **برنامه‌ریز**<br/>برنامهٔ روزانه و هفتگی، به‌همراه برنامهٔ هفتگی تولیدشده با هوش مصنوعی بر اساس هدف و زمان شما | 🃏 **فلش‌کارت SM-2**<br/>مرور هوشمند کارت‌ها با الگوریتم تکرار فاصله‌دار SM-2 |
-| 📄 **ابزار PDF**<br/>خلاصه‌سازی جزوه و کتاب، پادکست صوتی و ساخت آزمون از روی فایل PDF | 💬 **چت با مربی**<br/>گفت‌وگوی فارسی رسمی با قالب‌بندی مرتب و برجسته‌سازی نکته‌های مهم | 👥 **شش نقش کاربری**<br/>کنکوری، مدرسه، دانشجو، زبان‌آموز، یادگیری آزاد و معلم/مشاور؛ منو و سبک آزمون شخصی‌سازی‌شده |
-| ⏰ **یادآوری و کلاس**<br/>یادآوری مطالعه و مدیریت برنامهٔ کلاس‌ها در ربات تلگرام | 🔑 **کلید شخصی (BYOK)**<br/>سهمیهٔ رایگان روزانه، یا اتصال کلید شخصی Gemini برای استفادهٔ بدون سقف | 🎨 **تجربهٔ فارسی**<br/>راست‌چین کامل، وزیرمتن، روشن/تاریک و لودینگ کتابِ ورق‌خورنده |
+| 🧪 **Smart quizzes**<br/>Multiple-choice quizzes on any topic, with selectable question count, results and answer review; PDF booklet with Vazirmatn and LaTeX math | 📅 **Planner**<br/>Daily and weekly planning, plus an AI-generated weekly plan built around your goal and available time | 🃏 **SM-2 flashcards**<br/>Spaced-repetition review with the SM-2 algorithm |
+| 📄 **PDF tools**<br/>Summarize notes and books, generate an audio podcast, or build a quiz from a PDF | 💬 **Mentor chat**<br/>Formal, well-formatted conversation in English or Persian with key points highlighted | 👥 **Six roles**<br/>Konkur student, school student, university student, language learner, self-learner, teacher/counselor — with role-adapted menus and quiz styles |
+| ⏰ **Reminders & classes**<br/>Study reminders and weekly class schedules in the Telegram bot | 🔑 **Bring your own key (BYOK)**<br/>Free daily quota, or connect your own Gemini key for uncapped use | 🎨 **Bilingual experience**<br/>Full RTL Persian / LTR English, Vazirmatn, light/dark themes and a page-flipping book loading animation |
 
-## 📱 تصاویر
+## 📱 Screenshots
 
-<img src="assets/gallery.png" alt="نگاهی به کلارا — خانه، برنامه‌ریز، آزمون و گفتگو" width="100%" />
+<img src="assets/gallery.png" alt="A look at Clara — home, planner, quiz and chat" width="100%" />
 
-| خانه | برنامه‌ریز | آزمون |
+| Home | Planner | Quiz |
 |:---:|:---:|:---:|
-| ![خانه](assets/screenshots/home.png) | ![برنامه‌ریز](assets/screenshots/plan.png) | ![آزمون](assets/screenshots/quiz.png) |
-| **چت با کلارا** | **حالت تاریک** | **لودینگ کتاب** |
-| ![چت](assets/screenshots/chat.png) | ![خانه — تاریک](assets/screenshots/home-dark.png) | ![لودینگ](assets/screenshots/loading-dark.png) |
+| ![Home](assets/screenshots/home.png) | ![Planner](assets/screenshots/plan.png) | ![Quiz](assets/screenshots/quiz.png) |
+| **Chat with Clara** | **Dark mode** | **Book loading** |
+| ![Chat](assets/screenshots/chat.png) | ![Home — dark](assets/screenshots/home-dark.png) | ![Loading](assets/screenshots/loading-dark.png) |
 
-## ⬇️ دانلود
+## ⬇️ Download
 
-| بستر | فایل | حجم | توضیح |
+| Platform | File | Size | Notes |
 |---|---|---|---|
-| 🪟 ویندوز | [Clara-Setup-1.0.3.exe](https://github.com/behnoudet/clara/releases/download/v1.0.3/Clara-Setup-1.0.3.exe) | ۸۱٫۹ مگابایت | نصب‌کنندهٔ رسمی (NSIS) |
-| 🪟 ویندوز | [Clara-Portable-1.0.3.exe](https://github.com/behnoudet/clara/releases/download/v1.0.3/Clara-Portable-1.0.3.exe) | ۸۱٫۶ مگابایت | نسخهٔ پرتابل، بدون نیاز به نصب |
-| 🤖 اندروید | [clara-rn-arm64.apk](https://github.com/behnoudet/clara/releases/download/v1.0.3/clara-rn-arm64.apk) | ۳۲٫۲ مگابایت | React Native؛ اندروید ۷+، گوشی‌های ۶۴بیتی |
-| 🌐 وب / PWA | [clara.iphr.qzz.io/app](https://clara.iphr.qzz.io/app) | — | بدون نصب؛ قابل افزودن به صفحهٔ اصلی |
-| ✈️ تلگرام | [@ClaraStudyBot](https://t.me/ClaraStudyBot) | — | ربات رسمی کلارا |
+| 🪟 Windows | [Clara-Setup-1.1.0.exe](https://github.com/behnoudet/clara/releases/download/v1.1.0/Clara-Setup-1.1.0.exe) | ~82 MB | Official installer (NSIS) |
+| 🪟 Windows | [Clara-Portable-1.1.0.exe](https://github.com/behnoudet/clara/releases/download/v1.1.0/Clara-Portable-1.1.0.exe) | ~82 MB | Portable build, no installation |
+| 🤖 Android | [clara-rn-arm64.apk](https://github.com/behnoudet/clara/releases/download/v1.1.0/clara-rn-arm64.apk) | 32.2 MB | React Native; Android 7+, 64-bit phones |
+| 🌐 Web / PWA | [clara.iphr.qzz.io/app](https://clara.iphr.qzz.io/app) | — | No install; add to home screen |
+| ✈️ Telegram | [@ClaraStudyBot](https://t.me/ClaraStudyBot) | — | Official Clara bot |
 
-راهنمای نصب و شروع کار: [docs/user-guide.md](docs/user-guide.md) ·
-همهٔ نسخه‌ها: [Releases](../../releases)
+Install & getting-started guide: [docs/user-guide.md](docs/user-guide.md) ·
+All versions: [Releases](../../releases) · Changes: [CHANGELOG.md](CHANGELOG.md)
 
-## 🏗️ معماری (نمای کلی)
+## 🏗️ Architecture (overview)
 
-کلارا روی لبهٔ شبکه (Edge) اجرا می‌شود؛ یک بک‌اند واحد به هر چهار کلاینت سرویس می‌دهد:
+Clara runs at the edge; one backend serves all four clients:
 
-<img src="assets/architecture.png" alt="معماری کلارا" width="100%" />
+<img src="assets/architecture.png" alt="Clara architecture" width="100%" />
 
-- **بک‌اند:** Cloudflare Workers + Durable Objects — بدون سرور سنتی، با تأخیر کم در سراسر جهان.
-- **هوش مصنوعی:** Google Gemini (سهمیهٔ رایگان روزانه یا کلید شخصی کاربر — BYOK) و Workers AI برای تصویر و صدا.
-- **اندروید:** React Native با Expo؛ رابط فارسی راست‌چین، روشن/تاریک.
-- **ویندوز:** پوستهٔ سبک Electron روی وب‌اپلیکیشن رسمی کلارا (کد آن در پوشهٔ [`desktop/`](desktop/) همین مخزن است).
-- **وب:** PWA نصب‌پذیر با ورود ماندگار (کوکی ۹۰ روزه).
+- **Backend:** Cloudflare Workers + Durable Objects — no traditional server, low latency worldwide.
+- **AI:** Google Gemini (free daily quota or your own key — BYOK) and Workers AI for image and voice.
+- **Android:** React Native with Expo; bilingual EN/FA interface, light/dark.
+- **Windows:** a lightweight Electron shell around Clara's official web app (its code lives in [`desktop/`](desktop/) in this repo).
+- **Web:** installable PWA with persistent sign-in (90-day cookie).
 
-## 🛠️ پشتهٔ فناوری
+## 🛠️ Tech stack
 
 ![Cloudflare](https://img.shields.io/badge/Cloudflare-Workers%20%2B%20Durable%20Objects-F38020?style=flat-square&logo=cloudflare&logoColor=white)
 ![Gemini](https://img.shields.io/badge/Google-Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)
 ![React Native](https://img.shields.io/badge/React%20Native-Expo-61DAFB?style=flat-square&logo=react&logoColor=black)
 ![Electron](https://img.shields.io/badge/Electron-Desktop-47848F?style=flat-square&logo=electron&logoColor=white)
 ![Telegram](https://img.shields.io/badge/Telegram-Bot%20API-26A5E4?style=flat-square&logo=telegram&logoColor=white)
-![PWA](https://img.shields.io/badge/PWA-Vazirmatn%20RTL-12b374?style=flat-square)
+![PWA](https://img.shields.io/badge/PWA-EN%20%2F%20FA%20%C2%B7%20Vazirmatn-12b374?style=flat-square)
 
-| لایه | فناوری |
+| Layer | Technology |
 |---|---|
 | Backend | Cloudflare Workers, Durable Objects |
 | AI | Google Gemini, Workers AI |
 | Android | Expo / React Native |
 | Desktop | Electron + electron-builder |
-| Web | PWA, Vazirmatn font, RTL |
+| Web | PWA, Vazirmatn font, RTL/LTR |
 | Bot | Telegram Bot API |
 
-## 🗺️ نقشهٔ راه
+## 🗺️ Roadmap
 
-- [ ] اعلان‌های فشاری (Push) در اپ اندروید برای یادآوری مطالعه
-- [ ] همگام‌سازی آفلاین فلش‌کارت‌ها و برنامه‌ریز
-- [ ] آمار پیشرفت و نمودارهای مطالعه در خانه
-- [ ] پشتیبانی از فایل‌های صوتی و تصویری در چت
-- [ ] نسخهٔ iOS
+- [ ] Push notifications in the Android app for study reminders
+- [ ] Offline sync for flashcards and the planner
+- [ ] Progress stats and study charts on the home screen
+- [ ] Audio and image attachments in chat
+- [ ] iOS version
 
-## ❓ پرسش‌های پرتکرار
+## ❓ FAQ
 
-**چطور وارد شوم؟** در ربات تلگرام [@ClaraStudyBot](https://t.me/ClaraStudyBot)
-دستور `/login` را بزنید و کد را در وب، اندروید یا ویندوز وارد کنید.
+**How do I sign in?** Send `/login` to [@ClaraStudyBot](https://t.me/ClaraStudyBot)
+on Telegram and enter the code on the web, Android or Windows.
+
+**How do I switch to English (or Persian)?** Send `/language` in the bot, or use
+the language card in the app's *More* section. The choice syncs across the bot,
+the app and Clara's replies.
+
+**Is Clara free?** Yes — there is a free daily quota, and for heavier use you can
+connect your own Gemini key (BYOK).
+
+**Is it only for the Konkur exam?** No. Clara has six roles, and quizzes and
+planning work for any topic — languages, university subjects, professional
+skills and free learning.
+
+**How does the Windows version work?** It is a real desktop app (Electron) that
+runs Clara's official web app in its own window with its own icon; it needs an
+internet connection and keeps you signed in.
+
+**Will the APK install on my phone?** On almost all 64-bit Android 7+ phones
+(roughly 2017 and newer), yes.
+
+## 👤 Author
+
+Built by **Behnood** — [@behnoudet](https://github.com/behnoudet)
+
+## 🔒 Ownership & source
+
+This repository is Clara's **public showcase**: documentation, images, the user
+guide and the Windows desktop shell. Clara's core source code (backend, bot and
+mobile app) is **private and proprietary** and is not published here. Using Clara
+through the bot, the website and the releases is free; copying or redistributing
+the software without the owner's written permission is not allowed.
+Details: [LICENSE](LICENSE)
+
+---
+
+<div dir="rtl">
+
+## فارسی — کلارا چیست؟
+
+**کلارا** یک مشاور و مربی مطالعهٔ هوشمند است که حالا **دوزبانه (انگلیسی و فارسی)**
+شده و در چهار بستر در دسترس است: ربات تلگرام، وب‌اپلیکیشن (PWA)، اپلیکیشن
+اندروید و برنامهٔ دسکتاپ ویندوز. کلارا با لحنی رسمی و حرفه‌ای، در فارسی کاملاً
+راست‌چین و با فونت وزیرمتن و در انگلیسی چپ‌چین با تاریخ میلادی، برای همهٔ
+موضوعات مطالعه — نه فقط کنکور — طراحی شده است؛ از دانش‌آموز و دانشجو تا
+زبان‌آموز و علاقه‌مند به یادگیری آزاد.
+
+ورود به همهٔ بسترها یکپارچه است: کافی است در ربات تلگرام دستور `/login` را بزنید
+تا کد ورود بگیرید و با همان کد وارد وب، اندروید یا ویندوز شوید.
+
+### 🌍 انگلیسی و فارسی
+
+تازه در **نسخهٔ ۱٫۱٫۰**: پشتیبانی کامل از زبان انگلیسی در کنار فارسی.
+
+- **در همه‌جا:** صفحهٔ معرفی، وب‌اپ/PWA، اپ اندروید، نسخهٔ ویندوز (از طریق
+  وب‌اپ) و منوها و راهنمای ربات تلگرام، انگلیسی یا فارسی صحبت می‌کنند.
+- **یک انتخاب:** زبان شما در پروفایل‌تان ذخیره می‌شود تا ربات، اپ و پاسخ‌های
+  کلارا هم‌زبان بمانند. هر وقت خواستید با دستور `/language` در ربات یا کارت
+  زبان در بخش «بیشتر» اپ عوضش کنید.
+- **کلارا به زبان شما پاسخ می‌دهد** — تیتر و تأیید و خلاصه هم همان زبان — و
+  آزمون‌ها و برنامهٔ هفتگی هوش مصنوعی هم به زبان شما ساخته می‌شوند.
+- **جزئیات بومی:** در فارسی تاریخ جلالی و ارقام فارسی؛ در انگلیسی تاریخ میلادی،
+  ارقام لاتین، گزینه‌های A تا D و چیدمان چپ‌چین.
+- پیش‌فرض همچنان فارسی است؛ انگلیسی یک ضربه با شما فاصله دارد. محتوای شخصی
+  شما (یادداشت، برنامه، فلش‌کارت، گفتگو) هرگز خودکار ترجمه نمی‌شود.
+
+### ✨ امکانات
+
+- 🧪 **آزمون هوشمند** از هر موضوعی، با نتیجه و مرور پاسخ‌ها؛ دفترچهٔ PDF با وزیرمتن و فرمول LaTeX
+- 📅 **برنامه‌ریز** روزانه و هفتگی، به‌همراه برنامهٔ هفتگی تولیدشده با هوش مصنوعی
+- 🃏 **فلش‌کارت** با تکرار فاصله‌دار SM-2
+- 📄 **ابزار PDF**: خلاصه‌سازی، پادکست صوتی و ساخت آزمون از روی فایل
+- 💬 **چت با مربی** به فارسی یا انگلیسی، با قالب‌بندی مرتب و برجسته‌سازی نکته‌های مهم
+- 👥 **شش نقش کاربری**: کنکوری، مدرسه، دانشجو، زبان‌آموز، یادگیری آزاد و معلم/مشاور
+- ⏰ **یادآوری و کلاس** در ربات تلگرام · 🔑 **کلید شخصی (BYOK)** بعد از سهمیهٔ رایگان روزانه
+- 🎨 راست‌چین فارسی / چپ‌چین انگلیسی، وزیرمتن، روشن/تاریک و لودینگ کتابِ ورق‌خورنده
+
+### ⬇️ دانلود
+
+| بستر | فایل | حجم | توضیح |
+|---|---|---|---|
+| 🪟 ویندوز | [Clara-Setup-1.1.0.exe](https://github.com/behnoudet/clara/releases/download/v1.1.0/Clara-Setup-1.1.0.exe) | حدود ۸۲ مگابایت | نصب‌کنندهٔ رسمی (NSIS) |
+| 🪟 ویندوز | [Clara-Portable-1.1.0.exe](https://github.com/behnoudet/clara/releases/download/v1.1.0/Clara-Portable-1.1.0.exe) | حدود ۸۲ مگابایت | نسخهٔ پرتابل، بدون نیاز به نصب |
+| 🤖 اندروید | [clara-rn-arm64.apk](https://github.com/behnoudet/clara/releases/download/v1.1.0/clara-rn-arm64.apk) | ۳۲٫۲ مگابایت | React Native؛ اندروید ۷+، گوشی‌های ۶۴بیتی |
+| 🌐 وب / PWA | [clara.iphr.qzz.io/app](https://clara.iphr.qzz.io/app) | — | بدون نصب؛ قابل افزودن به صفحهٔ اصلی |
+| ✈️ تلگرام | [@ClaraStudyBot](https://t.me/ClaraStudyBot) | — | ربات رسمی کلارا |
+
+راهنمای نصب و شروع کار: [docs/user-guide.md](docs/user-guide.md) ·
+همهٔ نسخه‌ها: [Releases](../../releases) · تغییرات: [CHANGELOG.md](CHANGELOG.md)
+
+### ❓ پرسش‌های پرتکرار
+
+**چطور وارد شوم؟** در ربات [@ClaraStudyBot](https://t.me/ClaraStudyBot) دستور
+`/login` را بزنید و کد را در وب، اندروید یا ویندوز وارد کنید.
+
+**چطور زبان را عوض کنم؟** در ربات دستور `/language` را بزنید یا از کارت زبان در
+بخش «بیشتر» اپ استفاده کنید؛ انتخاب‌تان بین ربات، اپ و پاسخ‌های کلارا همگام می‌شود.
 
 **کلارا رایگان است؟** بله؛ سهمیهٔ رایگان روزانه دارد و برای استفادهٔ بیشتر
 می‌توانید کلید شخصی Gemini خود را متصل کنید (BYOK).
 
-**فقط برای کنکور است؟** خیر؛ شش نقش دارد و آزمون و برنامه‌ریزی برای هر
-موضوعی — زبان، دانشگاه، مهارت حرفه‌ای و یادگیری آزاد — کار می‌کند.
-
-**نسخهٔ ویندوز چطور کار می‌کند؟** یک برنامهٔ دسکتاپ واقعی (Electron) است که
-وب‌اپلیکیشن رسمی کلارا را با پنجره و آیکون خودش اجرا می‌کند؛ به اینترنت نیاز دارد
-و ورود شما در آن ذخیره می‌ماند.
+**فقط برای کنکور است؟** خیر؛ شش نقش دارد و آزمون و برنامه‌ریزی برای هر موضوعی
+کار می‌کند.
 
 **APK روی گوشی من نصب می‌شود؟** روی تقریباً همهٔ گوشی‌های اندروید ۷ به بالای
 ۶۴بیتی (از حدود ۲۰۱۷ به بعد) بله.
 
-## 👤 نویسنده
+### 👤 نویسنده و مالکیت
 
 ساخته‌شده توسط **Behnood** — [@behnoudet](https://github.com/behnoudet)
-
-## 🔒 مالکیت و منبع
 
 این مخزن، **ویترین عمومی** کلارا است: مستندات، تصاویر، راهنمای کاربر و پوستهٔ
 دسکتاپ ویندوز. کد منبع اصلی کلارا (بک‌اند، ربات و اپ موبایل) **خصوصی و اختصاصی**
@@ -134,28 +242,3 @@
 نرم‌افزار بدون اجازهٔ کتبی مالک ممنوع است. جزئیات: [LICENSE](LICENSE)
 
 </div>
-
----
-
-## English summary
-
-**Clara** is a formal, fully RTL Persian AI study mentor available on
-[Telegram](https://t.me/ClaraStudyBot), the [web/PWA](https://clara.iphr.qzz.io/app),
-Android (React Native, v1.0.3), and Windows (Electron shell in [`desktop/`](desktop/)).
-It offers six role-adapted experiences (Konkur student, school student, university
-student, language learner, self-learner, teacher/counselor), in-app quizzes on any
-topic, a daily planner plus an AI-generated weekly plan, SM-2 flashcards,
-PDF summary/podcast/quiz tools, reminders, an admin panel, and bring-your-own-key
-(BYOK) Gemini support — all in polished Persian with the Vazirmatn typeface and a
-signature page-flipping book loading animation.
-
-**Stack:** Cloudflare Workers + Durable Objects · Google Gemini · Expo/React Native ·
-Electron · PWA.
-
-**Downloads:** Windows installer/portable and Android APK from
-[Releases](../../releases/latest). Sign in everywhere with a code from `/login`
-in the Telegram bot — see the [user guide](docs/user-guide.md) (Persian).
-
-**Author:** Behnood ([@behnoudet](https://github.com/behnoudet)).
-This repository is a public showcase; Clara's core source code is private and
-proprietary — see [LICENSE](LICENSE).

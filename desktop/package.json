@@ -40,7 +40,7 @@
       ]
     }
   },
-  "description": "Clara — Persian AI study mentor (Windows desktop shell)",
+  "description": "Clara — bilingual (English/Persian) AI study mentor (Windows desktop shell)",
   "devDependencies": {
     "electron": "^33.0.0",
     "electron-builder": "^25.0.0"
@@ -54,5 +54,5 @@
     "pack": "electron-builder --win --dir",
     "start": "electron ."
   },
-  "version": "1.0.3"
+  "version": "1.1.0"
 }
